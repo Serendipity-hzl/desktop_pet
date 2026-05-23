@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.spec
+.env
+.venv/
+venv/
+data/config.json
+data/pet_state.json
+data/memory.json
+*.log
+.DS_Store
+Thumbs.db
